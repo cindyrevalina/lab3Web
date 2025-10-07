@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Latihan - Buku & Perpustakaan</title>
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+  <div class="info">
+    <b>Nama:</b> Cindy Revalina Simanullang <br>
+    <b>NIM:</b> 312410417 <br>
+    <b>Kelas:</b> TI.24.A.3 <br>
+    <b>Mata Kuliah:</b> Pemrograman Web 1
+  </div>
+
+  <h2>Formulir Data Peminjaman Buku</h2>
+
+    <form action="frm.php" method="post" onsubmit="kirimData(event)">
+        <header>Data Peminjam</header>
+        <div>
+            <label for="nama">Nama Peminjam:</label>
+            <input type="text" id="nama" name="nama" required>
+        </div>
+
+        <div>
+            <label for="buku">Nama Buku:</label>
+            <select id="buku" name="buku" required>
+              <option value="">-- Pilih Buku --</option>
+              <option value="Pemrograman Web">Pemrograman Web</option>
+              <option value="Basis Data">Basis Data</option>
+              <option value="Algoritma dan Struktur Data">Algoritma dan Struktur Data</option>
+              <option value="Sistem Operasi">Sistem Operasi</option>
+              <option value="Jaringan Komputer">Jaringan Komputer</option>
+              <option value="Kecerdasan Buatan">Kecerdasan Buatan</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="alamat">Alamat:</label>
+            <textarea id="alamat" name="alamat" required></textarea>
+        </div>
+
+        <div>
+            <label for="perpustakaan">Nama Perpustakaan:</label>
+            <select id="perpustakaan" name="perpustakaan[]" multiple required>
+              <option value="Perpustakaan Pusat">Perpustakaan Pusat</option>
+              <option value="Perpustakaan Fakultas Teknik">Perpustakaan Fakultas Teknik</option>
+              <option value="Perpustakaan Fakultas Ekonomi">Perpustakaan Fakultas Ekonomi</option>
+              <option value="Perpustakaan Pascasarjana">Perpustakaan Pascasarjana</option>
+              <option value="Perpustakaan Digital">Perpustakaan Digital</option>
+            </select>
+        </div>
+
+        <div class="gender-group" style="grid-column: 1 / 2;">
+            <label>Jenis Kelamin:</label>
+            <label><input type="radio" name="gender" value="Laki-laki" required> Laki-laki</label>
+            <label><input type="radio" name="gender" value="Perempuan" required> Perempuan</label>
+        </div>
+
+        <div class="full-width">
+            <input type="submit" value="Kirim Data">
+        </div>
+  </form>
+</body>
+</html>
